@@ -1,9 +1,7 @@
-const Footer = () => {
-  return (
-    <footer className="page-footer">
-      <p>&copy; {new Date().getFullYear()} Tian Lan. All Rights Reserved.</p>
-    </footer>
-  )
-}
+const Footer = () => (
+  <footer className="footer">
+    <p>© {new Date().getFullYear()} Tian Lan · Tokyo</p>
+  </footer>
+)
 
 export default Footer

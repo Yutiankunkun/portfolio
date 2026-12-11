@@ -1,14 +1,17 @@
 # Portfolio
 
-A personal portfolio website built with React and Vite, featuring a clean and minimalist design.
+A personal portfolio website built with React and Vite: one column, a serif headline, light and dark themes.
 
 ## Sections
 
-- **Home** — Navigation bar and Hero section with introduction and profile image
-- **About** — Personal bio, thesis paper link, source code link, and skill cards 
-- **Education** — Academic background 
-- **Projects** — Featured projects with tech stacks and links
-- **Contact** — Get in Touch with location and social links
+- **Hero** — name, one-line summary, links to GitHub, LinkedIn and the paper
+- **Research** — current research and the M.A. thesis paper
+- **Projects** — selected projects with stack and links
+- **Education** — three schools as a timeline
+- **Skills** — languages, frameworks and infrastructure
+- **Contact** — LinkedIn and GitHub
+
+Light and dark themes follow the system setting.
 
 ## Getting Started
 
@@ -37,4 +40,4 @@ npm run preview
 
 **Content Generation**: Most of the content in this project was generated using vibe coding.
 
-**Design Inspiration**: The web design inspiration comes from [Nollie Chen's Personal Website](https://github.com/nolliechyTW/React-Personal-Website).
+**Design**: redesigned in December 2026. The first version took its design from [Nollie Chen's Personal Website](https://github.com/nolliechyTW/React-Personal-Website).

@@ -1,62 +1,49 @@
+import Section from './Section'
+
 const Education = () => {
-  const baseUrl = import.meta.env.BASE_URL
-  const education = [
+  const base = import.meta.env.BASE_URL
+  const schools = [
     {
       school: 'Institute of Science Tokyo',
-      degree: 'Master of Engineering in Information and Communication Engineering',
+      degree: 'M.Eng., Information and Communication Engineering',
       period: 'Apr 2026 – Present',
-      specialization: 'Federated Learning Security, Medical Imaging AI',
-      logo: `${baseUrl}images/science-tokyo.jpg`,
-      showCoreCourses: false,
+      focus: 'Federated learning security, medical imaging AI',
+      logo: `${base}images/science-tokyo.jpg`,
     },
     {
       school: 'Hitotsubashi University',
-      degree: 'Master of Arts in Economics',
-      period: 'Apr 2024 - Mar 2026',
-      specialization: 'Motor Behavior Decoding with Deep Learning and Reservoir Computing',
-      coreCourses: 'Intermediate Econometrics, Statistics I, Mathematical Analysis I, Introduction to Medical Engineering',
-      logo: `${baseUrl}images/hitotsubashi.png`,
-      showCoreCourses: true,
+      degree: 'M.A., Economics',
+      period: 'Apr 2024 – Mar 2026',
+      focus: 'Thesis: decoding motor behavior with deep learning and reservoir computing',
+      logo: `${base}images/hitotsubashi.png`,
     },
     {
       school: 'Shanghai Maritime University',
-      degree: 'Bachelor of Management in International Accounting, Minor in English',
-      period: 'Sep 2018 - Jun 2022',
-      specialization: 'Financial Risk Analysis and Control in State-owned Enterprises',
-      coreCourses: 'International Finance, Auditing, Management Accounting, Advanced Financial Accounting',
-      logo: `${baseUrl}images/shanghai-maritime.png`,
-      showCoreCourses: true,
+      degree: 'B.Mgt., International Accounting, Minor in English',
+      period: 'Sep 2018 – Jun 2022',
+      focus: 'Financial risk analysis and control in state-owned enterprises',
+      logo: `${base}images/shanghai-maritime.png`,
     },
   ]
 
   return (
-    <section className="education" id="education">
-      <div className="section-heading">
-        <h1>Education</h1>
-      </div>
-      <div className="education-contents">
-        {education.map((edu, index) => (
-          <div key={index} className="education-box">
-            <div className="education-logo">
-              <img src={edu.logo} alt={edu.school} onError={(e) => { e.target.onerror = null; e.target.src = `https://placehold.co/64x64/e5e7eb/6b7280?text=Logo`; }} />
-            </div>
-            <div className="education-info">
-              <div className="education-header">
-                <h2>{edu.school}</h2>
-                <span className="period">{edu.period}</span>
+    <Section id="education" label="Education" title="Where I studied">
+      <ol className="timeline">
+        {schools.map((s) => (
+          <li key={s.school} className="timeline-item">
+            <img src={s.logo} alt="" className="logo" />
+            <div className="timeline-body">
+              <div className="timeline-top">
+                <h3>{s.school}</h3>
+                <span className="meta">{s.period}</span>
               </div>
-              <p className="degree">{edu.degree}</p>
-              <div className="education-details">
-                <p>{edu.specialization}</p>
-                {edu.showCoreCourses && edu.coreCourses && (
-                  <p>Core Courses: {edu.coreCourses}</p>
-                )}
-              </div>
+              <p className="degree">{s.degree}</p>
+              <p className="focus">{s.focus}</p>
             </div>
-          </div>
+          </li>
         ))}
-      </div>
-    </section>
+      </ol>
+    </Section>
   )
 }
 
