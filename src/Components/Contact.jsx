@@ -26,8 +26,8 @@ const Contact = () => {
             <div className="contact-text">
               <span>LinkedIn</span>
               <span>
-                <a href="https://www.linkedin.com/in/tian-lan-70a4863b5" target="_blank" rel="noopener noreferrer">
-                  linkedin.com/in/tian-lan-70a4863b5
+                <a href="https://www.linkedin.com/in/lantian0329/" target="_blank" rel="noopener noreferrer">
+                  linkedin.com/in/lantian0329
                 </a>
               </span>
             </div>

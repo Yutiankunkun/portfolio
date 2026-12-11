@@ -10,9 +10,9 @@ const Hero = () => {
         </p>
         <p>
           Specializing in full-stack software development and data analytics.
-          Researching AI for medical image analysis and computer-aided diagnosis.
+          Researching attacks and defenses in federated learning for medical imaging AI.
         </p>
-        <a href="https://www.linkedin.com/in/tian-lan-70a4863b5" target="_blank" rel="noopener noreferrer" className="download-btn">
+        <a href="https://www.linkedin.com/in/lantian0329/" target="_blank" rel="noopener noreferrer" className="download-btn">
           View Resume
         </a>
       </div>

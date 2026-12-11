@@ -7,18 +7,11 @@ const projects = [
     repoUrl: 'https://github.com/Yutiankunkun/smart-repo-agent',
   },
   {
-    title: 'Research Proposal Assistant',
-    techStack: 'Java / Spring Boot / LangChain4j / Docker / AWS EC2',
-    date: 'Feb 2026',
-    description: 'AI-powered chatbot to help students draft Japanese graduate school research plans with real-time conversational guidance. Full-stack app with Vue 3 frontend, Spring Boot backend, and SSE streaming.',
-    repoUrl: 'https://github.com/Yutiankunkun/tian-chatbot',
-  },
-  {
-    title: 'Holotest WeApp',
-    techStack: 'Taro / React / TypeScript',
-    date: 'Sep 2024',
-    description: 'Hololive personality matching WeChat Mini Program. 10-question A/B personality quiz that matches users with a Hololive member based on MBTI-style dimensional mapping.',
-    repoUrl: 'https://github.com/Yutiankunkun/holotest-weapp',
+    title: 'EEG Motor Decoding',
+    techStack: 'Python / PyTorch / Reservoir Computing',
+    date: 'March 2026',
+    description: 'Classifies skateboard tricks from 72-channel EEG signals with ESNNet, a model that combines reservoir computing with a CNN, and compares it with five deep-learning baselines. Code for my M.A. thesis, published on arXiv.',
+    repoUrl: 'https://github.com/Yutiankunkun/Motion-Decoding-Using-Biosignals',
   },
 ]
 

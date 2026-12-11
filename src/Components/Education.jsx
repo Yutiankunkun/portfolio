@@ -2,10 +2,10 @@ const Education = () => {
   const baseUrl = import.meta.env.BASE_URL
   const education = [
     {
-      school: 'Tokyo University of Science',
+      school: 'Institute of Science Tokyo',
       degree: 'Master of Engineering in Information and Communication Engineering',
       period: 'Apr 2026 – Present',
-      specialization: 'Medical Image Analysis, Computer Vision',
+      specialization: 'Federated Learning Security, Medical Imaging AI',
       logo: `${baseUrl}images/science-tokyo.jpg`,
       showCoreCourses: false,
     },
