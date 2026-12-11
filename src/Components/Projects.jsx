@@ -14,11 +14,11 @@ const projects = [
     title: 'EEG Motor Decoding',
     year: '2026',
     description:
-      'Classifies skateboard tricks from 72-channel EEG signals with ESNNet, which combines reservoir computing with a CNN, and compares it with five deep-learning baselines.',
+      'Classifies skateboard tricks from 72-channel EEG signals with ESNNet, which combines reservoir computing with a CNN, and compares it with five deep-learning baselines. Code for my M.A. thesis at Hitotsubashi University.',
     stack: ['Python', 'PyTorch', 'Reservoir Computing'],
     links: [
       { label: 'Code', url: 'https://github.com/Yutiankunkun/Motion-Decoding-Using-Biosignals' },
-      { label: 'Paper', url: 'https://arxiv.org/abs/2512.06725' },
+      { label: 'Thesis (arXiv)', url: 'https://arxiv.org/abs/2512.06725' },
     ],
   },
 ]
